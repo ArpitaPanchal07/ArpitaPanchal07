@@ -1,10 +1,8 @@
 <h1>Hey, I’m Arpita ✨</h1>
 
-<img align="right" src="coder.webp" width="400" alt="Developer working on a laptop" />
+<img align="right" src="coder.webp" width="360" alt="Developer working on a laptop" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A855F7&width=520&height=40&lines=Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Building • Learning • Exploring" />
-
-
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A855F7&width=420&height=40&lines=Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Building • Learning • Exploring" />
 
 🎯 Aspiring **AI/ML Engineer** curious about how technology can think, learn and solve problems.<br />
 🎓 Postgraduate student pursuing **M.Sc. IT** at **DAIICT, Gujarat**.<br />
@@ -35,6 +33,7 @@
 **Full Stack**
 
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,express,react,nodejs,flask" alt="MongoDB, MySQL, PostgreSQL, Express, React, Node.js, Flask" />
+
 **Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" />
