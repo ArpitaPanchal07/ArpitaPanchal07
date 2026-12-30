@@ -1,13 +1,15 @@
-<h1>Hey, I’m Arpita 👩‍💻</h1>
+<h1>Hey, I’m Arpita ✨</h1>
+
+<img align="right" src="coder.webp" width="400" alt="Developer working on a laptop" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A855F7&width=520&height=40&lines=Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Building • Learning • Exploring" />
 
-<img align="right" src="coder.webp" width="400" alt="Developer working on a laptop" />
+
 
 🎯 Aspiring **AI/ML Engineer** curious about how technology can think, learn and solve problems.<br />
 🎓 Postgraduate student pursuing **M.Sc. IT** at **DAIICT, Gujarat**.<br />
 💻 Building projects with **Machine Learning, Python & MERN Stack**.<br />
-✨ Currently exploring **AI concepts** and discovering new possibilities.<br />
+🚀 Currently exploring **AI concepts** and discovering new possibilities.<br />
 🤝 Open to collaborating on **AI projects** and building something exciting together.<br />
 📸 Fun fact: Turning random moments into mini photoshoots. 🌷
 
@@ -32,8 +34,7 @@
 
 **Full Stack**
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,flask" alt="MongoDB, Express, React, Node.js, Flask" />
-
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,express,react,nodejs,flask" alt="MongoDB, MySQL, PostgreSQL, Express, React, Node.js, Flask" />
 **Machine Learning**
 
 <img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" />
@@ -77,6 +78,7 @@ Estimates yearly health insurance premiums and explains what drives the cost. `R
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ArpitaPanchal07&theme=tokyonight" height="180" alt="Languages by repository" />
 <img src="https://streak-stats.demolab.com?user=ArpitaPanchal07&theme=tokyonight" height="180" alt="GitHub streak" />
+
 
 ### 📂 My Repositories
 
